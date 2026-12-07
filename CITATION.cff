@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using this software or benchmark data."
+title: "DGL bounded-composition enumeration and benchmark"
+type: software
+authors:
+  - family-names: Forghani-elahabad
+    given-names: Majid
+preferred-citation:
+  type: manuscript
+  title: "Lexicographic enumeration of bounded compositions with a minimum number of coordinate updates"
+  authors:
+    - family-names: Forghani-elahabad
+      given-names: Majid
+  year: 2026

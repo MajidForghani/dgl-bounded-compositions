@@ -1,0 +1,25 @@
+{
+  "profile": "paper",
+  "seed": 20261204,
+  "solution_cap": 100000,
+  "rejected_over_cap": {
+    "binary_edges": 8,
+    "heterogeneous_middle": 19,
+    "interspersed_zeros": 17,
+    "uniform_edges": 8,
+    "uniform_middle": 15,
+    "wide_bounds": 4
+  },
+  "repeats": 3,
+  "batch_ms": 60,
+  "timeout_seconds": 90,
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+  "cpu_count": 12,
+  "code_sha256": {
+    "benchmark.py": "dfa183e1a37b5fcc1d51d745aed70efc4b6d0cc153687cf132c84f79e7e7056e",
+    "generators.py": "647216aa946052144815b3c0cf3acbc908b726b34af8b76667390670e80a2e78"
+  }
+}

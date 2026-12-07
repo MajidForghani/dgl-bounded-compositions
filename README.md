@@ -80,3 +80,25 @@ The benchmark implementations of the two comparison methods follow Knuth's
 Algorithm Q in *The Art of Computer Programming*, Vol. 4A, Section 7.2.1.3,
 and Algorithm 1 of Forghani-elahabad and Bonani (2015).
 [2015 paper](https://doi.org/10.5540/03.2015.003.02.0043)
+
+
+## Follow-up experiments
+
+From the repository root, summarize the archived timings and verify the
+layered-network results:
+
+```bash
+python summarize_supplement.py
+python verify_network.py
+```
+
+To rerun the fixed-bound demand sweeps, the layered-network experiment, and
+the buffered Algorithm Q comparison:
+
+```bash
+python supplement.py --out runs/supplement.json
+python buffer_corpus.py --out runs/buffer_corpus.json
+```
+
+The original follow-up results are in `data/supplement.json` and
+`data/buffer_corpus.json`. The rerun commands write new results under `runs/`.

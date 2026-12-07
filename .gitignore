@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+smoke_results/
+paper_results/
+performance_profiles.pdf
+!figures/performance_profiles.pdf
